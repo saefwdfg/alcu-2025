@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block page_title %}Home{% endblock %}
+{% block content %}
+<div class="grid lg:grid-cols-3 gap-4">
+	<div class="col-span-2 p-6 bg-white rounded-xl border">
+		<h2 class="text-lg font-semibold mb-3">Welcome</h2>
+		<p class="text-sm text-gray-600">Manage recruitment across Ozamiz, Oroquieta, Tangub, and Calamba branches. Post jobs, track applications, and schedule interviews.</p>
+	</div>
+	<div class="p-6 bg-white rounded-xl border">
+		<h3 class="font-semibold mb-2">Quick Links</h3>
+		<div class="space-y-2 text-sm">
+			<a href="/hr" class="block px-3 py-2 rounded border hover:bg-gray-50">HR Dashboard</a>
+			<a href="/applicant" class="block px-3 py-2 rounded border hover:bg-gray-50">Applicant Portal</a>
+			<a href="/auth/register" class="block px-3 py-2 rounded border hover:bg-gray-50">Register</a>
+		</div>
+	</div>
+</div>
+{% endblock %}

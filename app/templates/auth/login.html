@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block page_title %}Login{% endblock %}
+{% block content %}
+<form method="post" class="max-w-md mx-auto bg-white p-6 rounded-xl border space-y-4">
+	<div>
+		<label class="block text-sm mb-1">Sign in as</label>
+		<select name="user_type" class="w-full border rounded px-3 py-2">
+			<option value="applicant">Applicant</option>
+			<option value="admin">HR/Admin</option>
+		</select>
+	</div>
+	<div>
+		<label class="block text-sm mb-1">Email</label>
+		<input name="email" type="email" class="w-full border rounded px-3 py-2" placeholder="you@example.com" required />
+	</div>
+	<div>
+		<label class="block text-sm mb-1">Password</label>
+		<input name="password" type="password" class="w-full border rounded px-3 py-2" required />
+	</div>
+	<button class="w-full bg-brand text-white py-2 rounded">Sign in</button>
+	<p class="text-center text-sm text-gray-500">No account? <a href="/auth/register" class="text-brand">Register</a></p>
+</form>
+{% endblock %}
